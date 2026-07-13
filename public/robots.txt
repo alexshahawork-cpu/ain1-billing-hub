@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ain1chickenx.vercel.app/sitemap.xml

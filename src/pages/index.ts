@@ -1,0 +1,10 @@
+export { default as ShopPage } from "./ShopPage";
+export { default as WholesalePage } from "./WholesalePage";
+export { default as AdsPage } from "./AdsPage";
+export { default as PlacesPage } from "./PlacesPage";
+export { default as AiRecipePage } from "./AiRecipePage";
+export { default as GamePage } from "./GamePage";
+export { default as MePage } from "./MePage";
+export { default as BusinessDirectoryPage } from "./BusinessDirectoryPage";
+export { default as NewsPage } from "./NewsPage";
+export { default as CommunityChatPage } from "./CommunityChatPage";
